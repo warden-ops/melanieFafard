@@ -69,7 +69,7 @@ function uet_report_conversion() {
       '<button type="button" id="cc-accept" class="cc-btn cc-btn-accept">Accepter</button>' +
       '<button type="button" id="cc-decline" class="cc-btn cc-btn-decline">Refuser</button>' +
       "</div>" +
-      '<p class="cc-small">Vous pourrez modifier votre choix en effaçant les données du site.</p>' +
+      '<p class="cc-small">Vous pouvez modifier ce choix en tout temps avec « Gérer mes cookies » dans le pied de page.</p>' +
       "</div>";
     document.body.appendChild(banner);
     return banner;
@@ -83,9 +83,11 @@ function uet_report_conversion() {
     banner.classList.add("show");
   }
 
-  function init() {
-    var banner = ensureBanner();
-    var consent = localStorage.getItem(KEY);
+  var choicesBound = false;
+
+  function bindChoices(banner) {
+    if (choicesBound) return;
+    choicesBound = true;
 
     document.getElementById("cc-accept").addEventListener("click", function () {
       localStorage.setItem(KEY, "accepted");
@@ -98,6 +100,28 @@ function uet_report_conversion() {
       localStorage.setItem(KEY, "rejected");
       hideBanner(banner);
       uetConsentUpdate("denied");
+    });
+  }
+
+  window.mfOpenCookieSettings = function () {
+    var banner = ensureBanner();
+    bindChoices(banner);
+    showBanner(banner);
+    if (!banner.hasAttribute("tabindex")) banner.setAttribute("tabindex", "-1");
+    banner.focus();
+  };
+
+  function init() {
+    var banner = ensureBanner();
+    var consent = localStorage.getItem(KEY);
+    bindChoices(banner);
+
+    document.addEventListener("click", function (event) {
+      var target = event.target;
+      var link = target && target.closest ? target.closest("a.footer-cookie-settings") : null;
+      if (!link) return;
+      event.preventDefault();
+      window.mfOpenCookieSettings();
     });
 
     if (consent === "accepted") {
