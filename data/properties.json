@@ -1,8 +1,126 @@
 {
   "baseUrl": "https://melaniefafardimmo.com",
   "agentUrl": "https://propriodirect.com/melanie-fafard",
-  "generatedAt": "2026-12-08T22:57:41.220138+00:00",
+  "generatedAt": "2026-12-10T02:11:38.583503+00:00",
   "listings": [
+    {
+      "uls": "28561756",
+      "country": "ca",
+      "province": "qc",
+      "city": "quebec",
+      "sector": "la-haute-saint-charles",
+      "street": "10192-rue-wilfrid-caron",
+      "title": "10192, Rue Wilfrid-Caron - Québec (La Haute-Saint-Charles)",
+      "shareTitle": "Maison de plain-pied - 10192, Rue Wilfrid-Caron, Québec (La Haute-Saint-Charles)",
+      "price": "379 000 $",
+      "address": "10192, Rue Wilfrid-Caron",
+      "cityLabel": "Québec (La Haute-Saint-Charles)",
+      "propertyType": "Maison de plain-pied",
+      "size": "99.6 mc",
+      "beds": "2",
+      "baths": "1",
+      "sallesEau": "",
+      "sold": false,
+      "isNew": false,
+      "description": "Maison de plain-pied en brique avec garage, située sur un vaste terrain de plus de 8 000 pi² agrémenté d'arbres matures. Le rez-de-chaussée offre un salon chaleureux et bien fenestré, une vaste cuisine et une salle à manger dotée d'une porte-patio donnant accès à la cour arrière. On y retrouve également deux chambres et une salle de bains. Le sous-sol comprend une salle de lavage, une salle d'eau et un espace polyvalent à aménager selon vos goûts et vos besoins. Située en coin de rue, à proximité d'une école et de tous les services, cette propriété offre un beau potentiel pour une famille.",
+      "proprioUrl": "https://propriodirect.com/capitale-nationale/quebec-la-haute-saint-charles/maison-de-plain-pied-a-vendre/10192-rue-wilfrid-caron-28561756/",
+      "centrisUrl": "https://www.centris.ca/fr/propriete~a-vendre/28561756",
+      "fallbackImage": "28561756.jpg",
+      "publicPath": "/ca/qc/quebec/la-haute-saint-charles/10192-rue-wilfrid-caron/",
+      "postalCode": "G2B3A7",
+      "datePosted": "2026/12/09",
+      "yearBuilt": "1967",
+      "livingArea": "99.6 mc",
+      "floorLevel": "",
+      "condoFees": "",
+      "parking": "Extérieur, Au garage",
+      "highlights": {
+        "Année de construction": "1967",
+        "Superficie habitable": "99.6 mc",
+        "Garage": "Attaché, Simple largeur"
+      },
+      "details": {
+        "Équipement disponible": "Échangeur d'air, Porte de garage électrique",
+        "Toiture": "Membrane élastomère",
+        "Zonage": "Résidentiel",
+        "Mode de chauffage": "Air soufflé",
+        "Garage": "Attaché, Simple largeur",
+        "Armoires": "Bois",
+        "Système d'égouts": "Municipal",
+        "Stationnement (total)": "Extérieur, Au garage",
+        "Énergie pour le chauffage": "Électricité",
+        "Fenêtres": "PVC",
+        "Particularités": "Coin de rue",
+        "Approvisionnement en eau": "Municipalité"
+      },
+      "inclusions": "Luminaires, habillage des fenêtres, lave-vaisselle, étagères du rangement.",
+      "exclusions": "",
+      "rooms": [
+        {
+          "name": "Cuisine",
+          "level": "1er niveau/RDC",
+          "dimensions": "11.11 X 15.3 ft irr / 3.63 X 4.65 m irr",
+          "flooring": "Céramique"
+        },
+        {
+          "name": "Salle à manger",
+          "level": "1er niveau/RDC",
+          "dimensions": "9.6 X 11.11 ft / 2.90 X 3.63 m",
+          "flooring": "Céramique"
+        },
+        {
+          "name": "Salle de bains",
+          "level": "1er niveau/RDC",
+          "dimensions": "5.2 X 8.7 ft / 1.57 X 2.62 m",
+          "flooring": "Céramique"
+        },
+        {
+          "name": "Salle familiale",
+          "level": "Sous-sol",
+          "dimensions": "11.7 X 34.5 ft irr / 3.53 X 10.49 m irr",
+          "flooring": "Béton"
+        },
+        {
+          "name": "Salle de lavage",
+          "level": "Sous-sol",
+          "dimensions": "9.10 X 17.2 ft irr / 3.00 X 5.23 m irr",
+          "flooring": "Béton"
+        },
+        {
+          "name": "Salle d'eau",
+          "level": "Sous-sol",
+          "dimensions": "4 X 7.5 ft / 1.22 X 2.26 m",
+          "flooring": "Céramique"
+        },
+        {
+          "name": "Bureau à domicile",
+          "level": "Sous-sol",
+          "dimensions": "7.10 X 11.10 ft / 2.39 X 3.61 m",
+          "flooring": "Béton"
+        },
+        {
+          "name": "Rangement",
+          "level": "Sous-sol",
+          "dimensions": "7.10 X 11.10 ft irr / 2.39 X 3.61 m irr",
+          "flooring": "Béton"
+        },
+        {
+          "name": "Rangement",
+          "level": "Sous-sol",
+          "dimensions": "7.2 X 12 ft / 2.18 X 3.66 m",
+          "flooring": "Béton"
+        }
+      ],
+      "taxes": {
+        "Total taxes": "3,034 $",
+        "Taxes municipales": "2,828 $",
+        "Taxes scolaires": "206 $",
+        "Terrain": "187,000 $",
+        "Bâtiment": "114,000 $",
+        "Évaluation totale": "301,000 $"
+      },
+      "additionalInfo": "Un nouveau certificat de localisation est en commande. Acheteurs, soyez informés que le courtier étant lié par contrat de courtage avec le vendeur, protège et promeut les intérêts de son client. Il vous donnera un traitement équitable. Soyez également avisés qu'il vous sera possible de vous faire représenter par le titulaire de permis de votre choix."
+    },
     {
       "uls": "20197781",
       "country": "ca",
