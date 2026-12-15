@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://melaniefafardimmo.com",
   "agentUrl": "https://propriodirect.com/melanie-fafard",
-  "generatedAt": "2026-12-14T03:04:37.782651+00:00",
+  "generatedAt": "2026-12-15T09:21:16.805604+00:00",
   "listings": [
     {
       "uls": "28561756",
@@ -201,103 +201,6 @@
         "Évaluation totale": "302,000 $"
       },
       "additionalInfo": "UNE PROPRIÉTÉ SOIGNEUSEMENT ENTRETENUE ET AMÉLIORÉE AU FIL DES ANS ! Ayant connu seulement deux propriétaires depuis sa construction, cette propriété a fait l'objet de nombreux investissements et améliorations au fil des années. Plusieurs composantes importantes ont été remplacées ou modernisées, offrant ainsi aux futurs propriétaires une maison bien entretenue, confortable et fonctionnelle. PRINCIPALES AMÉLIORATIONS ET RÉNOVATIONS 2021 -- Chauffage et climatisation Installation d'une nouvelle fournaise électrique et d'une thermopompe centrale, assurant un confort optimal en toute saison. Un investissement d'environ 11 000 $. 2023-2024 -- Aménagement du garage Transformation de l'abri d'auto en garage fermé, avec installation d'une nouvelle porte de garage motorisée en 2024. Un espace pratique pouvant accueillir une voiture et une moto. 2023 -- Aménagement du sous-sol Ajout d'une chambre spacieuse au sous-sol, idéale pour un adolescent, un invité ou un espace polyvalent. 2023 -- Espaces extérieurs Réfection de la galerie et du patio, permettant de profiter pleinement des beaux jours et de la cour arrière. 2022 -- Revêtements de plancher Installation de nouveaux planchers flottants. À noter que des planchers de bois franc se trouvent sous le revêtement flottant au rez-de-chaussée. 2020 -- Toiture Réfection complète de la toiture en bardeaux d'asphalte. 2020 -- Revêtement extérieur Remplacement du revêtement extérieur en vinyle. 2017 -- Portes et fenêtres Remplacement des portes et fenêtres, représentant un investissement d'environ 13 600 $. 2014-2015 -- Entrée d'eau municipale Remplacement de l'entrée d'eau, des travaux majeurs représentant un atout pour les futurs propriétaires. 2012 -- Salle de bain Rénovation de la salle de bain. À VENIR Remplacement du chauffe-eau Le vendeur s'engage à faire remplacer le chauffe-eau actuel par un appareil neuf, à ses frais, avant la signature de l'acte de vente."
-    },
-    {
-      "uls": "21078820",
-      "country": "ca",
-      "province": "qc",
-      "city": "saint-augustin-de-desmaures",
-      "sector": "centre",
-      "street": "164-rue-de-la-dentelliere",
-      "title": "164, Rue de la Dentellière - Saint-Augustin-de-Desmaures",
-      "shareTitle": "Maison à paliers multiples - 164, Rue de la Dentellière, Saint-Augustin-de-Desmaures",
-      "price": "",
-      "address": "164, Rue de la Dentellière",
-      "cityLabel": "Saint-Augustin-de-Desmaures",
-      "propertyType": "Maison à paliers multiples",
-      "size": "87.1 mc",
-      "beds": "3",
-      "baths": "2",
-      "sallesEau": "",
-      "sold": true,
-      "isNew": false,
-      "description": "Jolie maison à paliers soigneusement entretenue par ses propriétaires depuis 20 ans! Située dans un secteur familial, à proximité des écoles primaire et secondaire des Pionniers, du parc Delphis-Marois et de tous les services. Vous apprécierez son salon avec plafond cathédrale, sa cuisine fonctionnelle et ses trois chambres de belles dimensions, dont une au sous-sol. Deux salles de bain, une salle familiale et un atelier pratique complètent l'espace intérieur. À l'extérieur, vous profiterez d'un terrain aménagé de plus de 7 500 pi² avec patio, piscine hors terre 18' et cabanon. Une propriété accueillante, idéale pour la famille!",
-      "proprioUrl": "https://propriodirect.com/capitale-nationale/saint-augustin-de-desmaures/maison-a-paliers-multiples-a-vendre/164-rue-de-la-dentelliere-21078820/",
-      "centrisUrl": "https://www.centris.ca/fr/propriete~a-vendre/21078820",
-      "fallbackImage": "21078820.jpg",
-      "publicPath": "/ca/qc/saint-augustin-de-desmaures/centre/164-rue-de-la-dentelliere/",
-      "postalCode": "G3A2R4",
-      "datePosted": "2026/10/09",
-      "yearBuilt": "1987",
-      "livingArea": "87.1 mc",
-      "floorLevel": "",
-      "condoFees": "",
-      "parking": "Extérieur",
-      "highlights": {
-        "Année de construction": "1987",
-        "Superficie habitable": "87.1 mc"
-      },
-      "details": {
-        "Équipement disponible": "Installation aspirateur central, Échangeur d'air, Semi-meublé, Thermopompe murale",
-        "Toiture": "Bardeaux d'asphalte",
-        "Zonage": "Résidentiel",
-        "Mode de chauffage": "Plinthes à convection, Plinthes électriques",
-        "Piscine": "Hors-terre",
-        "Système d'égouts": "Municipal",
-        "Stationnement (total)": "Extérieur",
-        "Énergie pour le chauffage": "Électricité",
-        "Fenêtres": "PVC",
-        "Approvisionnement en eau": "Municipalité"
-      },
-      "inclusions": "Luminaires, habillage des fenêtres, hotte four à micro-ondes, lave-vaisselle, réfrigérateur, cuisinière, lit escamotable au sous-sol, deux (2) armoires de rangement dans la salle familiale, une (1) armoire de rangement dans le boudoir, thermopompe, échangeur d'air, aspirateur central et ses accessoires, pompe, échelle et accessoires de piscine (aucun chauffe-eau de piscine), auvent sur le patio arrière, garage d'hiver simple, balançoire extérieure et BBQ.",
-      "exclusions": "",
-      "rooms": [
-        {
-          "name": "Hall d'entrée/Vestibule",
-          "level": "1er niveau/RDC",
-          "dimensions": "5.8 X 3.3 ft irr / 1.73 X 0.99 m irr",
-          "flooring": "Bois"
-        },
-        {
-          "name": "Salon",
-          "level": "1er niveau/RDC",
-          "dimensions": "14.10 X 11.7 ft irr / 4.52 X 3.53 m irr",
-          "flooring": "Bois"
-        },
-        {
-          "name": "Salle à manger",
-          "level": "1er niveau/RDC",
-          "dimensions": "11.4 X 10.8 ft / 3.45 X 3.25 m",
-          "flooring": "Bois"
-        },
-        {
-          "name": "Salle de bains",
-          "level": "2ième étage",
-          "dimensions": "10.1 X 7.1 ft irr / 3.07 X 2.16 m irr",
-          "flooring": "Céramique"
-        },
-        {
-          "name": "Atelier",
-          "level": "Sous-sol",
-          "dimensions": "15.1 X 11.1 ft irr / 4.60 X 3.38 m irr",
-          "flooring": "Béton"
-        },
-        {
-          "name": "Salle de bains",
-          "level": "Sous-sol",
-          "dimensions": "10.7 X 8.3 ft irr / 3.23 X 2.51 m irr",
-          "flooring": "Linoléum"
-        }
-      ],
-      "taxes": {
-        "Total taxes": "3,377 $",
-        "Taxes municipales": "3,134 $",
-        "Taxes scolaires": "243 $",
-        "Terrain": "186,000 $",
-        "Bâtiment": "174,000 $",
-        "Évaluation totale": "360,000 $"
-      },
-      "additionalInfo": "Nouveau certificat de localisation en commande. Acheteurs, soyez informés que le courtier étant lié par contrat de courtage avec le vendeur, protège et promeut les intérêts de son client. Il vous donnera un traitement équitable. Soyez également avisés qu'il vous sera possible de vous faire représenter par le titulaire de permis de votre choix."
     },
     {
       "uls": "16582662",

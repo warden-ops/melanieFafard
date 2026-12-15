@@ -1,9 +1,12 @@
 {
-  "generatedAt": "2026-12-14T03:04:37.783406+00:00",
+  "generatedAt": "2026-12-15T09:21:16.806368+00:00",
   "agentUrl": "https://propriodirect.com/melanie-fafard",
   "includeSold": true,
   "maxListings": 30,
-  "removedStale": [],
+  "removedStale": [
+    "/home/runner/work/melanieFafard/melanieFafard/assets/img/proprietes/21078820",
+    "/home/runner/work/melanieFafard/melanieFafard/assets/img/proprietes/21078820.jpg"
+  ],
   "listings": [
     {
       "uls": "28561756",
@@ -85,14 +88,6 @@
       "source": "centris",
       "publicPath": "/ca/qc/quebec/beauport/129-rue-allaire/",
       "ogShareImage": "assets/img/proprietes/20197781/og-share.jpg"
-    },
-    {
-      "uls": "21078820",
-      "photoCount": 0,
-      "photos": [],
-      "source": "proprio",
-      "publicPath": "/ca/qc/saint-augustin-de-desmaures/centre/164-rue-de-la-dentelliere/",
-      "ogShareImage": null
     },
     {
       "uls": "16582662",
