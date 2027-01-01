@@ -1,6 +1,6 @@
 {
   "generatedFrom": "scripts/update_map_pins.py",
-  "pinCount": 96,
+  "pinCount": 97,
   "pins": [
     {
       "lat": 46.82601,
@@ -674,6 +674,14 @@
       "area": "La Cité-Limoilou",
       "status": "vendu",
       "uls": "16582662"
+    },
+    {
+      "lat": 46.87372,
+      "lng": -71.15848,
+      "title": "Boul. Ste-Anne",
+      "area": "Beauport",
+      "status": "vendu",
+      "uls": "13802896"
     }
   ]
 }

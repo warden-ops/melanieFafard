@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://melaniefafardimmo.com",
   "agentUrl": "https://propriodirect.com/melanie-fafard",
-  "generatedAt": "2026-12-31T19:25:21.936807+00:00",
+  "generatedAt": "2027-01-01T19:21:26.613517+00:00",
   "listings": [
     {
       "uls": "28561756",
@@ -277,7 +277,7 @@
       "street": "3882-boul-ste-anne-109",
       "title": "3882, Boul. Ste-Anne, 109 - Québec (Beauport)",
       "shareTitle": "Appartement - 3882, Boul. Ste-Anne, 109, Québec (Beauport)",
-      "price": "319 900 $",
+      "price": "",
       "address": "3882, Boul. Ste-Anne, 109",
       "cityLabel": "Québec (Beauport)",
       "propertyType": "Appartement",
@@ -285,7 +285,7 @@
       "beds": "2",
       "baths": "2",
       "sallesEau": "",
-      "sold": false,
+      "sold": true,
       "isNew": false,
       "description": "Spacieux condo clé en main offrant près de 940 pi², des plafonds de 9 pieds et une aire de vie ouverte. La chambre principale comprend un walk-in, une salle de bain attenante et un accès direct au grand patio avec vue partielle sur le Fleuve. Deux salles de bain, salle de lavage indépendante, nombreux rangements et deux stationnements, dont un au garage. Profitez également de la piste cyclable longeant le fleuve, accessible à proximité immédiate de l'immeuble, idéale pour les promenades et les sorties à vélo. À quelques minutes des Chutes Montmorency, de l'Île d'Orléans et du Vieux-Québec.",
       "proprioUrl": "https://propriodirect.com/capitale-nationale/quebec-beauport/appartement-a-vendre/3882-boul-ste-anne-109-13802896/",
